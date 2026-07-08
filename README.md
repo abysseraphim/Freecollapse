@@ -3,7 +3,7 @@
 > Byte-insertion payload generator for security testing and parser analysis.
 
 <p align="center">
-  <img src="./assets/freecollapse.png" width="700">
+  <img src="./statics/freecollapse.png" width="700">
 </p>
 
 ---
